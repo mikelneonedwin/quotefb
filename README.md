@@ -25,13 +25,27 @@ A lightweight Manifest V3 Chrome Extension that automatically scrolls Facebook s
 
 ---
 
-## Installation & Setup
+## Installation & Setup (Load Unpacked)
 
-1. Open Google Chrome (or Brave, Edge, Arc).
-2. Go to `chrome://extensions/`.
-3. Enable **Developer mode** (top-right toggle).
-4. Click **Load unpacked** (top-left button).
-5. Select this project directory (`/home/winner/workspace/quotefb`).
+Because this extension is not published on the Chrome Web Store, you can load and run it directly in any Chromium browser (Google Chrome, Brave, Microsoft Edge, Helium, Opera) as an unpacked extension:
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/mikelneonedwin/quotefb.git
+cd quotefb
+```
+
+### 2. Load into your browser
+
+1. Open your browser and navigate to the extensions management page:
+   - Chrome / Brave: `chrome://extensions` or `brave://extensions`
+   - Edge: `edge://extensions`
+   - Helium: `helium://extensions`
+2. Turn on **Developer mode** via the toggle switch in the top-right corner.
+3. Click the **Load unpacked** button in the top toolbar.
+4. In the directory selection dialog, select the cloned `quotefb` folder.
+5. Whenever you pull updates from Git (`git pull`), return to the extensions page and click the reload icon on the `QuoteFB` card.
 
 ---
 
